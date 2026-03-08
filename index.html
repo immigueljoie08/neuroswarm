@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neural Swarm — by Miguel Joie</title>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      body { margin: 0; padding: 0; background: #03040a; }
+      /* Neon range input thumb */
+      input[type=range]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        width: 14px; height: 14px; border-radius: 50%;
+        background: #00ffcc;
+        box-shadow: 0 0 8px #00ffcc;
+        cursor: pointer;
+      }
+      input[type=range]::-moz-range-thumb {
+        width: 14px; height: 14px; border-radius: 50%;
+        background: #00ffcc; border: none; cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
